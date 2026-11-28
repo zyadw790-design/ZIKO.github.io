@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة الابتسامة لطب الأسنان</title>
+    <style>
+        /* إعدادات عامة للصفحة */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #f3faf9;
+            color: #0d3a41;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* حاوية لتوسيط المحتوى وتحديد أقصى عرض */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* الهيدر العلوي */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #d3e6e4;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: inline-block;
+            font-size: 22px;
+            font-weight: bold;
+            color: #0f766e;
+        }
+
+        nav {
+            float: left;
+            margin-top: 4px;
+        }
+
+        nav a {
+            margin-right: 18px;
+            color: #4d6b70;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #0f766e;
+        }
+
+        /* قسم البداية (Hero) */
+        .hero {
+            padding: 50px 0;
+            background-color: #f3faf9;
+        }
+
+        .hero-text {
+            display: inline-block;
+            width: 58%;
+            vertical-align: middle;
+        }
+
+        .hero-text h1 {
+            font-size: 38px;
+            margin-top: 0;
+            margin-bottom: 12px;
+            color: #0d3a41;
+        }
+
+        .hero-text p {
+            font-size: 17px;
+            color: #4d6b70;
+            margin-bottom: 20px;
+        }
+
+        .hero-box {
+            display: inline-block;
+            width: 38%;
+            vertical-align: middle;
+            text-align: center;
+            background-color: #ffffff;
+            border: 1px solid #d3e6e4;
+            border-radius: 16px;
+            padding: 30px 15px;
+            font-size: 64px;
+        }
+
+        /* الأزرار */
+        .btn {
+            display: inline-block;
+            background-color: #0f766e;
+            color: #ffffff;
+            padding: 11px 22px;
+            border-radius: 25px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            margin-left: 8px;
+        }
+
+        .btn:hover {
+            background-color: #0d3a41;
+        }
+
+        .btn-outline {
+            display: inline-block;
+            background-color: transparent;
+            color: #0d3a41;
+            padding: 9px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            border: 2px solid #0f766e;
+        }
+
+        /* الأقسام والكروت */
+        section {
+            padding: 45px 0;
+        }
+
+        section h2 {
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 6px;
+            color: #0d3a41;
+        }
+
+        .subtitle {
+            color: #4d6b70;
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            display: inline-block;
+            width: 30%;
+            vertical-align: top;
+            background-color: #ffffff;
+            border: 1px solid #d3e6e4;
+            border-radius: 14px;
+            padding: 18px;
+            margin-left: 2%;
+            margin-bottom: 16px;
+        }
+
+        .card h3 {
+            margin-top: 8px;
+            margin-bottom: 6px;
+            font-size: 18px;
+            color: #0d3a41;
+        }
+
+        .card p {
+            margin: 0;
+            color: #4d6b70;
+            font-size: 15px;
+        }
+
+        /* قسم داكن مميز */
+        .dark-section {
+            background-color: #0d3a41;
+            color: #ffffff;
+        }
+
+        .dark-section h2 {
+            color: #ffffff;
+        }
+
+        .dark-section .subtitle {
+            color: #cbe7e4;
+        }
+
+        .dark-card {
+            display: inline-block;
+            width: 30%;
+            vertical-align: top;
+            background-color: #154d57;
+            border: 1px solid #2b6c77;
+            border-radius: 14px;
+            padding: 18px;
+            margin-left: 2%;
+            margin-bottom: 16px;
+        }
+
+        .dark-card h3 {
+            margin-top: 8px;
+            margin-bottom: 6px;
+            font-size: 18px;
+            color: #ffffff;
+        }
+
+        .dark-card p {
+            margin: 0;
+            color: #cbe7e4;
+            font-size: 15px;
+        }
+
+        /* قائمة الأسعار */
+        .price-box {
+            background-color: #ffffff;
+            border: 1px solid #d3e6e4;
+            border-radius: 14px;
+            padding: 10px 20px;
+        }
+
+        .price-row {
+            padding: 12px 0;
+            border-bottom: 1px dashed #d3e6e4;
+        }
+
+        .price-row span {
+            font-weight: bold;
+        }
+
+        .price-row strong {
+            float: left;
+            color: #0f766e;
+        }
+
+        /* الأسئلة الشائعة */
+        details {
+            background-color: #ffffff;
+            border: 1px solid #d3e6e4;
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin-bottom: 10px;
+        }
+
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        details p {
+            margin-top: 8px;
+            margin-bottom: 0;
+            color: #4d6b70;
+        }
+
+        /* نموذج الحجز */
+        form {
+            background-color: #ffffff;
+            border: 1px solid #d3e6e4;
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #d3e6e4;
+            border-radius: 8px;
+            font-family: Tahoma, Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        /* الفوتر وزر واتساب */
+        footer {
+            background-color: #ffffff;
+            border-top: 1px solid #d3e6e4;
+            text-align: center;
+            padding: 20px;
+            color: #4d6b70;
+            font-size: 14px;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background-color: #1faa59;
+            color: #ffffff;
+            padding: 12px 18px;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">عيادة الابتسامة</div>
+            <nav>
+                <a href="#services">الخدمات</a>
+                <a href="#prices">الأسعار</a>
+                <a href="#faq">الأسئلة</a>
+                <a href="#book">احجز موعد</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h1>ابتسامتك تبدأ بعناية صحيحة</h1>
+                <p>نوفر خدمات علاج وتجميل الأسنان بأحدث الأجهزة وبأسلوب مريح ومناسب لجميع الأعمار.</p>
+                <a href="#book" class="btn">احجز الآن</a>
+                <a href="#services" class="btn-outline">تصفح الخدمات</a>
+            </div>
+            <div class="hero-box">🦷</div>
+        </div>
+    </div>
+
+    <section id="services">
+        <div class="container">
+            <h2>خدماتنا الطبية</h2>
+            <p class="subtitle">مجموعة متكاملة من خدمات الأسنان اليومية والتجميلية</p>
+
+            <div class="card">
+                <div>🪥</div>
+                <h3>تنظيف وتلميع الأسنان</h3>
+                <p>إزالة الجير والتصبغات للحفاظ على صحة اللثة ولمعان الأسنان.</p>
+            </div>
+
+            <div class="card">
+                <div>✨</div>
+                <h3>تبييض الأسنان</h3>
+                <p>جلسات تبييض آمنة وسريعة للحصول على درجة أفتح للأسنان.</p>
+            </div>
+
+            <div class="card">
+                <div>🛠️</div>
+                <h3>الحشوات التجميلية</h3>
+                <p>علاج التسوس بحشوات بلون الأسنان الطبيعي بدقة عالية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="dark-section">
+        <div class="container">
+            <h2>لماذا تختار عيادتنا؟</h2>
+            <p class="subtitle">نهتم بالتعقيم، الدقة، وراحة المريض في كل زيارة</p>
+
+            <div class="dark-card">
+                <h3>تعقيم كامل</h3>
+                <p>التزام صارم ببروتوكولات التعقيم بين كل حالة وأخرى.</p>
+            </div>
+
+            <div class="dark-card">
+                <h3>مواعيد منظمة</h3>
+                <p>حجز مسبق لتقليل وقت الانتظار داخل العيادة.</p>
+            </div>
+
+            <div class="dark-card">
+                <h3>متابعة مستمرة</h3>
+                <p>إرشادات واضحة بعد العلاج لضمان أفضل نتيجة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="prices">
+        <div class="container">
+            <h2>باقة الأسعار التقريبية</h2>
+            <p class="subtitle">أسعار واضحة قبل بدء أي إجراء طبي</p>
+
+            <div class="price-box">
+                <div class="price-row">
+                    <span>كشف واستشارة</span>
+                    <strong>200 ج.م</strong>
+                </div>
+                <div class="price-row">
+                    <span>تنظيف وتلميع الأسنان</span>
+                    <strong>450 ج.م</strong>
+                </div>
+                <div class="price-row">
+                    <span>تبييض الأسنان</span>
+                    <strong>1200 ج.م</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <h2>الأسئلة الشائعة</h2>
+            <p class="subtitle">إجابات سريعة على أكثر الاستفسارات شيوعاً</p>
+
+            <details>
+                <summary>هل جلسة تنظيف الأسنان مؤلمة؟</summary>
+                <p>في أغلب الحالات تكون بسيطة ومريحة، وإذا كانت اللثة حساسة يتم التعامل معها بحذر.</p>
+            </details>
+
+            <details>
+                <summary>كيف يمكنني حجز موعد؟</summary>
+                <p>يمكنك تعبئة نموذج الحجز بالأسفل أو التواصل مباشرة عبر زر واتساب.</p>
+            </details>
+        </div>
+    </section>
+
+    <section id="book">
+        <div class="container">
+            <h2>احجز موعدك الآن</h2>
+            <p class="subtitle">اترك بياناتك وسيتواصل معك فريق العيادة لتأكيد الموعد</p>
+
+            <form id="whatsapp-form">
+                <label for="name">الاسم بالكامل</label>
+                <input type="text" id="name" name="name" placeholder="اكتب اسمك" required>
+
+                <label for="phone">رقم الهاتف</label>
+                <input type="tel" id="phone" name="phone" placeholder="01xxxxxxxxx" required>
+
+                <label for="service">الخدمة المطلوبة</label>
+                <select id="service" name="service">
+                    <option value="كشف واستشارة">كشف واستشارة</option>
+                    <option value="تنظيف وتلميع الأسنان">تنظيف وتلميع الأسنان</option>
+                    <option value="تبييض الأسنان">تبييض الأسنان</option>
+                    <option value="حشو تجميلي">حشو تجميلي</option>
+                </select>
+
+                <label for="notes">ملاحظات إضافية</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="اكتب أي تفاصيل تحب إضافتها"></textarea>
+
+                <br><br>
+                <button type="submit" class="btn">إرسال عبر واتساب</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("whatsapp-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            var phoneNumber = "201011021843"; // ضع رقم المسؤول هنا بكود الدولة
+            var name = document.getElementById("name").value;
+            var phone = document.getElementById("phone").value;
+            var service = document.getElementById("service").value;
+            var notes = document.getElementById("notes").value;
+
+            var text =
+                "طلب حجز جديد - عيادة الابتسامة\n" +
+                "الاسم: " + name + "\n" +
+                "رقم الهاتف: " + phone + "\n" +
+                "الخدمة: " + service + "\n" +
+                "ملاحظات: " + (notes || "لا يوجد");
+
+            var url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(text);
+            window.open(url, "_blank");
+        });
+    </script>
+
+                <label for="notes">ملاحظات إضافية</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="اكتب أي تفاصيل تحب إضافتها"></textarea>
+
+                <br><br>
+                <button type="submit" class="btn">إرسال طلب الحجز</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        جميع الحقوق محفوظة © عيادة الابتسامة لطب الأسنان
+    </footer>
+
+    <a href="#" class="whatsapp-btn">واتساب</a>
+
+</body>
+</html>
